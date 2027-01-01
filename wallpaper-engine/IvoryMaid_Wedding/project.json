@@ -1,0 +1,88 @@
+{
+	"contentrating": "Everyone",
+	"description": "IvoryMaid Wedding 4K | AI-assisted adaptation\nBased on Zero エミリア  爱蜜莉雅\nhttps://steamcommunity.com/sharedfiles/filedetails/?id=3444943347\nOriginal listing: pixiv.net/artworks/128251120 | pixiv.net/users/51593577 | asset ID 90676039\nWorkshop particles: 2914579837, 2626112187",
+	"file": "scene.json",
+	"general": {
+		"properties": {
+			"newproperty": {
+				"index": 0,
+				"order": 100,
+				"text": "水波纹",
+				"type": "bool",
+				"value": true
+			},
+			"newproperty1": {
+				"index": 1,
+				"order": 101,
+				"text": "流星",
+				"type": "bool",
+				"value": true
+			},
+			"newproperty2": {
+				"index": 2,
+				"order": 102,
+				"text": "粒子",
+				"type": "bool",
+				"value": true
+			},
+			"newproperty3": {
+				"index": 3,
+				"order": 103,
+				"text": "鸟",
+				"type": "bool",
+				"value": true
+			},
+			"newproperty4": {
+				"index": 4,
+				"order": 104,
+				"text": "背景晃动",
+				"type": "bool",
+				"value": true
+			},
+			"newproperty5": {
+				"index": 5,
+				"order": 105,
+				"text": "光束",
+				"type": "bool",
+				"value": true
+			},
+			"schemecolor": {
+				"order": 0,
+				"text": "ui_browse_properties_scheme_color",
+				"type": "color",
+				"value": "1 1 1"
+			},
+			"newproperty6": {
+				"index": 6,
+				"order": 106,
+				"text": "龙翼摆动",
+				"type": "bool",
+				"value": true
+			},
+			"newproperty7": {
+				"index": 7,
+				"order": 107,
+				"text": "龙尾摆动",
+				"type": "bool",
+				"value": true
+			},
+			"newproperty8": {
+				"index": 8,
+				"order": 108,
+				"text": "流苏轻摆",
+				"type": "bool",
+				"value": true
+			}
+		}
+	},
+	"preview": "preview.jpg",
+	"ratingsex": "none",
+	"ratingviolence": "none",
+	"tags": [
+		"Anime"
+	],
+	"title": "IvoryMaid Wedding 4K",
+	"type": "scene",
+	"version": 0,
+	"visibility": "public"
+}

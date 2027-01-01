@@ -1,0 +1,118 @@
+{
+	"controlpoint" : 
+	[
+		{
+			"flags" : 0,
+			"id" : 0,
+			"offset" : "0 0 0"
+		},
+		{
+			"flags" : 0,
+			"id" : 1,
+			"offset" : "1500 0 0"
+		},
+		{
+			"flags" : 0,
+			"id" : 2,
+			"offset" : "123 0 0"
+		},
+		{
+			"flags" : 0,
+			"id" : 3,
+			"offset" : "0 0 0"
+		},
+		{
+			"flags" : 0,
+			"id" : 4,
+			"offset" : "0 0 0"
+		},
+		{
+			"flags" : 0,
+			"id" : 5,
+			"offset" : "0 0 0"
+		},
+		{
+			"flags" : 0,
+			"id" : 6,
+			"offset" : "0 0 0"
+		},
+		{
+			"flags" : 0,
+			"id" : 7,
+			"offset" : "0 0 0"
+		}
+	],
+	"emitter" : 
+	[
+		{
+			"distancemax" : 64,
+			"distancemin" : 0,
+			"id" : 6,
+			"name" : "sphererandom",
+			"rate" : 100
+		}
+	],
+	"flags" : 0,
+	"initializer" : 
+	[
+		{
+			"id" : 2,
+			"max" : 25,
+			"min" : 25,
+			"name" : "lifetimerandom"
+		},
+		{
+			"id" : 3,
+			"max" : 60,
+			"min" : 50,
+			"name" : "sizerandom"
+		},
+		{
+			"id" : 4,
+			"min" : "255 255 255",
+			"name" : "colorrandom"
+		},
+		{
+			"id" : 5,
+			"max" : "50 5 0",
+			"min" : "20 100 0",
+			"name" : "velocityrandom"
+		}
+	],
+	"material" : "materials/workshop/2626112187/particle/halo_2.json",
+	"maxcount" : 30,
+	"operator" : 
+	[
+		{
+			"drag" : 0.1,
+			"gravity" : "30 0 0",
+			"id" : 7,
+			"name" : "movement"
+		},
+		{
+			"controlpoint" : 1,
+			"id" : 8,
+			"name" : "controlpointattract",
+			"origin" : "0 0 0",
+			"scale" : 128,
+			"threshold" : 2048
+		},
+		{
+			"controlpoint" : 2,
+			"id" : 9,
+			"name" : "controlpointattract",
+			"origin" : "0 0 0",
+			"scale" : 256,
+			"threshold" : 1024
+		}
+	],
+	"renderer" : 
+	[
+		{
+			"id" : 1,
+			"name" : "sprite"
+		}
+	],
+	"sequencemultiplier" : 30,
+	"starttime" : 0
+}

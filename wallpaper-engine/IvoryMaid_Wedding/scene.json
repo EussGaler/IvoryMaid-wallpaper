@@ -1,0 +1,700 @@
+{
+	"camera": {
+		"center": "0.00000 0.00000 -1.00000",
+		"eye": "0.00000 0.00000 0.00000",
+		"up": "0.00000 1.00000 0.00000"
+	},
+	"general": {
+		"ambientcolor": "0.30000 0.30000 0.30000",
+		"bloom": false,
+		"bloomhdrfeather": 0.1,
+		"bloomhdriterations": 8,
+		"bloomhdrscatter": 1.619,
+		"bloomhdrstrength": 2.0,
+		"bloomhdrthreshold": 1.0,
+		"bloomstrength": 2.0,
+		"bloomthreshold": 0.64999998,
+		"bloomtint": "1.00000 1.00000 1.00000",
+		"camerafade": true,
+		"cameraparallax": false,
+		"cameraparallaxamount": 0.5,
+		"cameraparallaxdelay": 0.1,
+		"cameraparallaxmouseinfluence": 0.5,
+		"camerapreview": true,
+		"camerashake": false,
+		"camerashakeamplitude": 0.5,
+		"camerashakeroughness": 1.0,
+		"camerashakespeed": 3.0,
+		"clearcolor": "0.70000 0.70000 0.70000",
+		"clearenabled": true,
+		"farz": 10000.0,
+		"fov": 50.0,
+		"gravitydirection": "0.00000 -1.00000 0.00000",
+		"gravitystrength": 1.0,
+		"hdr": false,
+		"nearz": 0.0099999998,
+		"orthogonalprojection": {
+			"height": 2160,
+			"width": 3840
+		},
+		"perspectiveoverridefov": 90.0,
+		"skylightcolor": "0.30000 0.30000 0.30000",
+		"winddirection": "0.70700 0.70700 0.00000",
+		"windenabled": false,
+		"windstrength": 1.0,
+		"zoom": 1.0
+	},
+	"objects": [
+		{
+			"castshadow": false,
+			"effects": [
+				{
+					"file": "effects/waterripple/effect.json",
+					"id": 286,
+					"name": "",
+					"passes": [
+						{
+							"constantshadervalues": {
+								"animationspeed": 0.11,
+								"ratio": 1.73,
+								"ripplestrength": 0.1,
+								"scale": 1.04,
+								"scrolldirection": 0.0,
+								"scrollspeed": 0.02
+							},
+							"id": 287,
+							"textures": [
+								null,
+								"masks/waterripple_mask_2352416e",
+								"effects/waterripplenormal"
+							]
+						}
+					],
+					"visible": {
+						"user": "newproperty",
+						"value": true
+					}
+				},
+				{
+					"file": "effects/shake/effect.json",
+					"id": 366,
+					"name": "",
+					"passes": [
+						{
+							"constantshadervalues": {
+								"bounds": "0 1",
+								"friction": "1 1",
+								"speed": 0.99000001,
+								"strength": 0.1
+							},
+							"id": 367,
+							"textures": [
+								null,
+								"masks/shake_mask_a88bcf94"
+							]
+						}
+					],
+					"visible": {
+						"user": "newproperty4",
+						"value": true
+					}
+				}
+			],
+			"id": 16,
+			"image": "models/01_bg_sky_sea.json",
+			"name": "01_bg_sky_sea",
+			"origin": "1920.00000 1080.00000 0.00000",
+			"size": "3840.00000 2160.00000"
+		},
+		{
+			"angles": "0.00000 -0.00000 0.00950",
+			"id": 406,
+			"instanceoverride": {
+				"alpha": 0.85000002,
+				"count": 0.07,
+				"id": 408,
+				"lifetime": 1.91,
+				"rate": 1.2,
+				"size": 1.89
+			},
+			"name": "Twinkling shooting star",
+			"origin": "3961.88647 1831.03870 0.00000",
+			"particle": "particles/workshop/2914579837/deku_twinkle_shootingstar.json",
+			"scale": "-1.00000 1.00000 1.00000",
+			"visible": {
+				"user": "newproperty1",
+				"value": true
+			}
+		},
+		{
+			"id": 127,
+			"instanceoverride": {
+				"controlpoint1": "4557.92578 -330.78894 0.00000",
+				"controlpoint2": "2293.88428 1108.32751 0.00000",
+				"count": 0.25,
+				"id": 52
+			},
+			"name": "birds",
+			"origin": "4204.77441 1261.91992 0.00000",
+			"parallaxDepth": "0.10000 0.10000",
+			"particle": "particles/workshop/2626112187/birds.json",
+			"scale": "-1.00000 1.00000 1.00000",
+			"visible": {
+				"user": "newproperty3",
+				"value": true
+			}
+		},
+		{
+			"id": 2685,
+			"instanceoverride": {
+				"alpha": 0.69999999,
+				"count": 0.34,
+				"id": 2686,
+				"lifetime": 1.71,
+				"size": 0.73000002
+			},
+			"name": "平整积雪",
+			"origin": "2244.61914 1244.73584 0.00000",
+			"particle": "particles/presets/snowflat.json",
+			"scale": "1.52036 1.68469 1.00000",
+			"visible": {
+				"user": "newproperty2",
+				"value": true
+			}
+		},
+		{
+			"castshadow": false,
+			"effects": [
+				{
+					"file": "effects/lightshafts/effect.json",
+					"id": 120,
+					"name": "",
+					"passes": [
+						{
+							"combos": {
+								"DIRECTDRAW": 1,
+								"RAYMODE": 1,
+								"RENDERING": 1
+							},
+							"constantshadervalues": {
+								"colorastart": "1 1 1",
+								"colorend": "0.43529411764705883 0.8862745098039215 1",
+								"colorwexponent": 1.63,
+								"colorwintensity": 1,
+								"noiseamount": 0.33000001,
+								"noisescale": 1.17,
+								"point0": "0.75 0.25",
+								"point1": "0.75 0.75",
+								"point2": "0.25 0.75",
+								"point3": "0.25 0.25",
+								"rayfeather": "0.01 0.07",
+								"rayradius": 0,
+								"rayscale": "0.66 1.01",
+								"raysmoothness": 0.51999998,
+								"rayspeed": 0.30000001,
+								"rayzstartangle": 0,
+								"rayzzendangle": 1.0
+							},
+							"id": 121
+						}
+					],
+					"visible": true
+				}
+			],
+			"id": 119,
+			"name": "光束 - 径向",
+			"origin": "2300.50146 339.24823 0.00000",
+			"shape": "quad",
+			"visible": {
+				"user": "newproperty5",
+				"value": true
+			}
+		},
+		{
+			"name": "02_ribbon_upper",
+			"id": 7002,
+			"image": "models/02_ribbon_upper.json",
+			"origin": "1920.00000 1080.00000 0.00000",
+			"size": "3840.00000 2160.00000",
+			"castshadow": false,
+			"effects": [
+				{
+					"file": "effects/foliagesway/effect.json",
+					"id": 8200,
+					"name": "",
+					"passes": [
+						{
+							"constantshadervalues": {
+								"phase": 0.81999999,
+								"power": 1.03,
+								"ratio": 0.30000001,
+								"scale": 0.050000001,
+								"scrolldirection": 0.0,
+								"speeduv": 3.1800001,
+								"strength": 0.60000002
+							},
+							"id": 8201,
+							"textures": [
+								null,
+								"masks/foliagesway_mask_upper_0",
+								null
+							]
+						}
+					],
+					"visible": true
+				},
+				{
+					"file": "effects/foliagesway/effect.json",
+					"id": 8202,
+					"name": "",
+					"passes": [
+						{
+							"constantshadervalues": {
+								"phase": 0.5,
+								"power": 1.0,
+								"ratio": 0.30000001,
+								"scale": 0.050000001,
+								"scrolldirection": 0.0,
+								"speeduv": 7.1399999,
+								"strength": 0.40000001
+							},
+							"id": 8203,
+							"textures": [
+								null,
+								"masks/foliagesway_mask_upper_2",
+								null
+							]
+						}
+					],
+					"visible": true
+				},
+				{
+					"file": "effects/shake/effect.json",
+					"id": 8204,
+					"name": "",
+					"passes": [
+						{
+							"constantshadervalues": {
+								"bounds": "0 1",
+								"friction": "1 1",
+								"speed": 0.82999998,
+								"strength": 0.1
+							},
+							"id": 8205,
+							"textures": [
+								null,
+								"masks/shake_mask_a7160b19"
+							]
+						}
+					],
+					"visible": true
+				}
+			]
+		},
+		{
+			"name": "03_character_body",
+			"id": 7003,
+			"image": "models/03_character_body.json",
+			"origin": "1920.00000 1080.00000 0.00000",
+			"size": "3840.00000 2160.00000",
+			"castshadow": false,
+			"effects": [
+				{
+					"id": 8300,
+					"name": "长发起伏",
+					"file": "effects/shake/effect.json",
+					"passes": [
+						{
+							"id": 8301,
+							"constantshadervalues": {
+								"bounds": "0 1",
+								"friction": "1 1",
+								"speed": 1.39,
+								"strength": 0.099
+							},
+							"textures": [
+								null,
+								"masks/shake_mask_hair_lift",
+								"masks/shake_mask_hair_delay"
+							],
+							"combos": {
+								"TIMEOFFSET": 1
+							}
+						}
+					],
+					"visible": true
+				},
+				{
+					"file": "effects/foliagesway/effect.json",
+					"id": 8302,
+					"name": "",
+					"passes": [
+						{
+							"constantshadervalues": {
+								"phase": 0.5,
+								"power": 1.0,
+								"ratio": 0.30000001,
+								"scale": 0.050000001,
+								"scrolldirection": 0.0,
+								"speeduv": 2.48,
+								"strength": 0.47999999
+							},
+							"id": 8303,
+							"textures": [
+								null,
+								"masks/foliagesway_mask_skirt50",
+								null
+							]
+						}
+					],
+					"visible": true
+				},
+				{
+					"id": 8304,
+					"name": "发梢缓动",
+					"file": "effects/shake/effect.json",
+					"passes": [
+						{
+							"id": 8305,
+							"constantshadervalues": {
+								"bounds": "0 1",
+								"friction": "1 1",
+								"speed": 0.61,
+								"strength": 0.055
+							},
+							"textures": [
+								null,
+								"masks/shake_mask_hair_breeze"
+							]
+						}
+					],
+					"visible": true
+				},
+				{
+					"id": 8308,
+					"name": "流苏轻摆",
+					"file": "effects/shake/effect.json",
+					"passes": [
+						{
+							"id": 8309,
+							"constantshadervalues": {
+								"bounds": "0 1",
+								"friction": "1 1",
+								"speed": 2.28,
+								"strength": 0.028
+							},
+							"textures": [
+								null,
+								"masks/shake_mask_tassel"
+							]
+						}
+					],
+					"visible": {
+						"user": "newproperty8",
+						"value": true
+					}
+				},
+				{
+					"file": "effects/shake/effect.json",
+					"id": 8306,
+					"name": "",
+					"passes": [
+						{
+							"constantshadervalues": {
+								"bounds": "0 1",
+								"friction": "1 1",
+								"speed": 0.82999998,
+								"strength": 0.1
+							},
+							"id": 8307,
+							"textures": [
+								null,
+								"masks/shake_mask_a7160b19"
+							]
+						}
+					],
+					"visible": true
+				}
+			]
+		},
+		{
+			"name": "04_ribbon_lower",
+			"id": 7004,
+			"image": "models/04_ribbon_lower.json",
+			"origin": "1920.00000 1080.00000 0.00000",
+			"size": "3840.00000 2160.00000",
+			"castshadow": false,
+			"effects": [
+				{
+					"file": "effects/foliagesway/effect.json",
+					"id": 8400,
+					"name": "",
+					"passes": [
+						{
+							"constantshadervalues": {
+								"phase": 0.81999999,
+								"power": 1.03,
+								"ratio": 0.30000001,
+								"scale": 0.050000001,
+								"scrolldirection": 0.0,
+								"speeduv": 3.1800001,
+								"strength": 0.60000002
+							},
+							"id": 8401,
+							"textures": [
+								null,
+								"masks/foliagesway_mask_lower_0",
+								null
+							]
+						}
+					],
+					"visible": true
+				},
+				{
+					"file": "effects/foliagesway/effect.json",
+					"id": 8402,
+					"name": "",
+					"passes": [
+						{
+							"constantshadervalues": {
+								"phase": 0.5,
+								"power": 1.0,
+								"ratio": 0.30000001,
+								"scale": 0.050000001,
+								"scrolldirection": 0.0,
+								"speeduv": 7.1399999,
+								"strength": 0.40000001
+							},
+							"id": 8403,
+							"textures": [
+								null,
+								"masks/foliagesway_mask_lower_2",
+								null
+							]
+						}
+					],
+					"visible": true
+				},
+				{
+					"file": "effects/shake/effect.json",
+					"id": 8404,
+					"name": "",
+					"passes": [
+						{
+							"constantshadervalues": {
+								"bounds": "0 1",
+								"friction": "1 1",
+								"speed": 0.82999998,
+								"strength": 0.1
+							},
+							"id": 8405,
+							"textures": [
+								null,
+								"masks/shake_mask_a7160b19"
+							]
+						}
+					],
+					"visible": true
+				}
+			]
+		},
+		{
+			"name": "05_tail",
+			"id": 7005,
+			"image": "models/05_tail.json",
+			"origin": "1920.00000 1080.00000 0.00000",
+			"size": "3840.00000 2160.00000",
+			"castshadow": false,
+			"effects": [
+				{
+					"file": "effects/foliagesway/effect.json",
+					"id": 8500,
+					"name": "龙尾摆动",
+					"passes": [
+						{
+							"constantshadervalues": {
+								"phase": 0.1,
+								"power": 1.0,
+								"ratio": 1.15,
+								"scale": 0.050000001,
+								"scrolldirection": 0.0,
+								"speeduv": 1.56,
+								"strength": 0.64
+							},
+							"id": 8501,
+							"textures": [
+								null,
+								"masks/foliagesway_mask_tail",
+								null
+							]
+						}
+					],
+					"visible": {
+						"user": "newproperty7",
+						"value": true
+					}
+				},
+				{
+					"file": "effects/shake/effect.json",
+					"id": 8502,
+					"name": "",
+					"passes": [
+						{
+							"constantshadervalues": {
+								"bounds": "0 1",
+								"friction": "1 1",
+								"speed": 0.82999998,
+								"strength": 0.1
+							},
+							"id": 8503,
+							"textures": [
+								null,
+								"masks/shake_mask_a7160b19"
+							]
+						}
+					],
+					"visible": true
+				}
+			]
+		},
+		{
+			"name": "06_wings",
+			"id": 7006,
+			"image": "models/06_wings.json",
+			"origin": "1920.00000 1080.00000 0.00000",
+			"size": "3840.00000 2160.00000",
+			"castshadow": false,
+			"effects": [
+				{
+					"file": "effects/foliagesway/effect.json",
+					"id": 8600,
+					"name": "龙翼摆动",
+					"passes": [
+						{
+							"constantshadervalues": {
+								"phase": 0.0,
+								"power": 1.0,
+								"ratio": 1.45,
+								"scale": 0.050000001,
+								"scrolldirection": 0.0,
+								"speeduv": 3.1,
+								"strength": 0.56
+							},
+							"id": 8601,
+							"textures": [
+								null,
+								"masks/foliagesway_mask_wing",
+								null
+							]
+						}
+					],
+					"visible": {
+						"user": "newproperty6",
+						"value": true
+					}
+				},
+				{
+					"file": "effects/shake/effect.json",
+					"id": 8602,
+					"name": "",
+					"passes": [
+						{
+							"constantshadervalues": {
+								"bounds": "0 1",
+								"friction": "1 1",
+								"speed": 0.82999998,
+								"strength": 0.1
+							},
+							"id": 8603,
+							"textures": [
+								null,
+								"masks/shake_mask_a7160b19"
+							]
+						}
+					],
+					"visible": true
+				}
+			]
+		},
+		{
+			"name": "07_eyes",
+			"id": 7007,
+			"image": "models/07_eyes.json",
+			"origin": "1920.00000 1080.00000 0.00000",
+			"size": "3840.00000 2160.00000",
+			"castshadow": false,
+			"effects": [
+				{
+					"file": "effects/shake/effect.json",
+					"id": 8700,
+					"name": "",
+					"passes": [
+						{
+							"combos": {
+								"DIRECTION": 1
+							},
+							"constantshadervalues": {
+								"bounds": "0.995 0.998",
+								"friction": "1 1",
+								"speed": 1.0,
+								"strength": 0.1
+							},
+							"id": 8701,
+							"textures": [
+								null,
+								"masks/shake_mask_3681c23c",
+								null,
+								"masks/shake_mask_a354a142"
+							]
+						}
+					],
+					"visible": true
+				},
+				{
+					"file": "effects/iris/effect.json",
+					"id": 8702,
+					"name": "",
+					"passes": [
+						{
+							"constantshadervalues": {
+								"noiseamount": 0.059999999,
+								"phase": 0.0,
+								"rough": 0.2,
+								"scale": "0.66 0.66",
+								"speed": 0.31999999
+							},
+							"id": 8703,
+							"textures": [
+								null,
+								"masks/iris_mask_0d07d899"
+							]
+						}
+					],
+					"visible": true
+				},
+				{
+					"file": "effects/shake/effect.json",
+					"id": 8704,
+					"name": "",
+					"passes": [
+						{
+							"constantshadervalues": {
+								"bounds": "0 1",
+								"friction": "1 1",
+								"speed": 0.82999998,
+								"strength": 0.1
+							},
+							"id": 8705,
+							"textures": [
+								null,
+								"masks/shake_mask_a7160b19"
+							]
+						}
+					],
+					"visible": true
+				}
+			]
+		}
+	],
+	"version": 5
+}
